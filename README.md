@@ -95,6 +95,16 @@ Replace `<KEY_NAME_OR_ADDRESS>` with your funded account (e.g., `alice` for loca
 
 ---
 
+## 🔍 Explore deployed contract (Testnet)
+
+View the contract in Stellar Lab's Contract Explorer:
+
+https://lab.stellar.org/smart-contracts/contract-explorer?$=network$id=testnet&label=Testnet&horizonUrl=https:////horizon-testnet.stellar.org&rpcUrl=https:////soroban-testnet.stellar.org&passphrase=Test%20SDF%20Network%20/;%20September%202015;&smartContracts$explorer$contractId=CAUHRM4HZARIN46ZRWOYA2YFQB2AB44FLLNZK4F64UFQK5DG4MD3S4ID;;
+
+![Contract Explorer screenshot](assets/contract-explorer.png)
+
+---
+
 ## 🧩 Project Tips
 
 - Contracts are isolated; each contract should own its own `Cargo.toml` and use the workspace for dependency management.
